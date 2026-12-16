@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="logo.jpeg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Your cart — Mirrors Focus Studio</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header scrolled solid" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Mirrors Focus Studio home">
+        <img class="brand-logo" src="logo.jpeg" alt="" width="46" height="46">
+        <span class="brand-name">MIRRORS FOCUS <b>STUDIO</b></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/#work">Work</a>
+        <a href="/shop">Shop</a>
+        <a href="/account">Account</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-link" href="/cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 7h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <section class="page-hero wrap">
+      <p class="eyebrow">Checkout</p>
+      <h1>Your <em>cart</em></h1>
+    </section>
+    <div class="wrap" id="cart-root"><p class="small-muted">Loading your cart…</p></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="logo.jpeg" alt="" width="54" height="54">
+        <p><em>Beyond the image, we capture the feeling.</em>© <span id="year"></span> Mirrors Focus Studio</p>
+      </div>
+      <nav class="footer-links" aria-label="Contact links">
+        <a href="https://wa.me/254757714989" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:mirrorsfocusproductions@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

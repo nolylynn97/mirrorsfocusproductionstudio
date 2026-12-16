@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <meta name="description" content="Photography and films that hold on to how the day felt. Mirrors Focus Studio — portraits, birthdays, graduations, brands and events. Beyond the image, we capture the feeling.">
+  <meta property="og:title" content="Mirrors Focus Studio — Photography &amp; Film">
+  <meta property="og:description" content="Beyond the image, we capture the feeling. Portraits, birthdays, graduations, brands and events.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/logo.jpeg">
+  <link rel="icon" href="/logo.jpeg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Mirrors Focus Studio — Photography &amp; Film</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Mirrors Focus Studio, back to top">
+        <img class="brand-logo" src="/logo.jpeg" alt="Mirrors Focus Studio" width="46" height="46">
+        <span class="brand-name">MIRRORS FOCUS <b>STUDIO</b></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#birthdays">Birthdays</a>
+        <a href="#graduations">Graduations</a>
+        <a href="#film">Film</a>
+        <a href="#services">Services</a>
+        <a href="shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="account">Account</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-link" href="cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 7h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+        <a class="button small header-cta" href="shop">Book a shoot</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero-mark" src="/logo.jpeg" alt="" aria-hidden="true">
+      <div class="wrap">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Photography &amp; Film</p>
+          <h1 id="hero-title">Beyond the image, we capture <em>the feeling.</em></h1>
+          <p class="hero-tagline"><strong>Honest, thoughtful stories</strong> for the people and moments you want to remember. Portraits, birthdays, graduations, brands and events.</p>
+          <div class="hero-actions">
+            <a class="button" href="#contact">Request a quote</a>
+            <a class="button secondary" href="#work">See the work</a>
+          </div>
+        </div>
+        <!-- HERO PHOTOS: six highlights from the "images" folder. Swap a src to change a photo; edit the caption text freely. -->
+        <div class="contact-sheet reveal" aria-label="Six highlights from the studio">
+          <figure class="frame"><img alt="Birthday portrait: smiling close-up against a soft mauve arch" src="media/photos/birthday5.jpeg"><figcaption>01 / TOGETHER</figcaption></figure>
+          <figure class="frame"><img alt="Graduation portrait: magazine-cover style in cap and gown" src="media/photos/graduation2.jpeg" style="object-position: 50% 15%"><figcaption>02 / STILL</figcaption></figure>
+          <figure class="frame"><img alt="Birthday portrait: seated in black drapes in warm red light" src="media/photos/birthday4.jpeg"><figcaption>03 / IN MOTION</figcaption></figure>
+          <figure class="frame"><img alt="Graduation portrait: blowing a kiss in a Class of 2026 stole" src="media/photos/graduation4.jpeg"><figcaption>04 / CLASS OF 2026</figcaption></figure>
+          <figure class="frame"><img alt="Birthday portrait: perched on a white plinth in a bright blue studio" src="media/photos/birthday6.jpeg" style="object-position: 50% 30%"><figcaption>05 / STUDIO</figcaption></figure>
+          <figure class="frame"><img alt="Graduation portrait: tipping her cap in a lilac suit and stole" src="media/photos/graduation5.jpeg" style="object-position: 50% 30%"><figcaption>06 / PROUD</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Birthdays</span><span>Graduations</span><span>Portraits</span><span>Families</span><span>Brands</span><span>Events</span><span>Films</span>
+        <span>Birthdays</span><span>Graduations</span><span>Portraits</span><span>Families</span><span>Brands</span><span>Events</span><span>Films</span>
+      </div>
+    </div>
+
+    <!-- PORTFOLIO: each article's data-category must match a filter: portraits, events, brands. -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">A few stories</p><h2 id="work-title">Selected <em>work</em></h2></div>
+          <p>Real people, open hearts, and the details that make a day yours.</p>
+        </div>
+        <div class="filters reveal" role="group" aria-label="Filter portfolio by category">
+          <button class="filter" type="button" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="events">Events</button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="brands">Brands</button>
+        </div>
+        <!-- PORTFOLIO FILMS: each story opens on its own page. -->
+        <div class="portfolio-grid reveal" id="portfolio-grid">
+          <article class="work-card" data-category="events">
+            <a class="work-image work-video" href="events.html" aria-label="Open the event film">
+              <video src="media/videos/birthday-video.mp4" preload="metadata" muted playsinline aria-hidden="true"></video>
+              <span class="video-placeholder" aria-hidden="true"><span class="play-button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg></span><span class="video-caption">Events / Birthday</span></span>
+            </a>
+            <div class="work-meta"><h3>Room for everyone</h3><span>Events</span></div>
+          </article>
+          <article class="work-card" data-category="brands">
+            <a class="work-image work-video" href="brands.html" aria-label="Open the brand film">
+              <video src="media/videos/business2.mp4" preload="metadata" muted playsinline aria-hidden="true"></video>
+              <span class="video-placeholder" aria-hidden="true"><span class="play-button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg></span><span class="video-caption">Brands / Studio</span></span>
+            </a>
+            <div class="work-meta"><h3>Made with intention</h3><span>Brands</span></div>
+          </article>
+        </div>
+        <p class="sr-status" id="filter-status" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
+      </div>
+    </section>
+
+    <!-- BIRTHDAYS: photos live in the "images" folder. To add more, copy a <figure> line and change the file name and alt text. -->
+    <section class="section birthday-section" id="birthdays" aria-labelledby="birthdays-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Milestones</p><h2 id="birthdays-title">Birthday <em>shoots</em></h2></div>
+          <p>A new year, a new look. Studio sessions styled around you, with sets, colour and light to match the mood.</p>
+        </div>
+        <div class="birthday-grid reveal">
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday1.jpeg" alt="Birthday portrait: seated on white studio steps beside a styled bookshelf" style="object-position: 50% 20%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday5.jpeg" alt="Birthday portrait: smiling close-up, hands raised beside her face, against a soft mauve arch"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday4.jpeg" alt="Birthday portrait: seated in black drapes, glancing over her shoulder in warm red light"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday2.jpeg" alt="Birthday portrait: full-length pose in a knit vest and wide trousers on a blue textured backdrop" style="object-position: 50% 15%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday3.jpeg" alt="Birthday portrait: close headshot with long braids against a pink and violet backdrop"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday6.jpeg" alt="Birthday portrait: perched on a white plinth in a bright blue studio with window-shadow light" style="object-position: 50% 30%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday7.jpeg" alt="Birthday portrait in black and white: smiling, holding flowing fabric out to each side" style="object-position: 50% 10%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/birthday8.jpeg" alt="Birthday portrait: standing barefoot holding long black fabric in a warm set with arched alcoves" style="object-position: 50% 20%"></figure>
+        </div>
+        <p class="birthday-cta reveal"><a class="button" href="#contact">Book a birthday shoot</a></p>
+      </div>
+    </section>
+
+    <!-- GRADUATIONS: photos live in the "images" folder. To add more, copy a <figure> line and change the file name and alt text. -->
+    <section class="section" id="graduations" aria-labelledby="graduations-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Milestones</p><h2 id="graduations-title">Graduation <em>shoots</em></h2></div>
+          <p>You earned it. Cap, gown and stole, in portraits that are as proud as you are.</p>
+        </div>
+        <div class="birthday-grid reveal">
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduation2.jpeg" alt="Graduation portrait: magazine-cover style in cap and gown with a green satin hood" style="object-position: 50% 10%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduation3.jpeg" alt="Graduation portrait: full-length, laughing mid-step in a black gown and gold heels" style="object-position: 50% 20%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduation1.jpeg" alt="Graduation portrait: smiling in a mortarboard and lilac suit, hands in pockets" style="object-position: 50% 15%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduation4.jpeg" alt="Graduation portrait: blowing a kiss in a black gown and a Class of 2026 stole" style="object-position: 50% 15%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduation5.jpeg" alt="Graduation portrait: tipping her cap in a lilac suit and stole, with a faded portrait of herself behind" style="object-position: 50% 25%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduant1.jpeg" alt="Graduation portrait: standing beside her gown and Class of 2026 stole, holding her scroll" style="object-position: 50% 15%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduant5.jpeg" alt="Graduation portrait: smiling with her scroll in a red checked dress and stole" style="object-position: 50% 20%"></figure>
+          <figure class="birthday-shot"><img loading="lazy" src="media/photos/graduant3.jpeg" alt="Graduation portrait: seated beside a bouquet of red roses, raising a syringe in celebration" style="object-position: 50% 30%"></figure>
+        </div>
+        <p class="birthday-cta reveal"><a class="button" href="#contact">Book a graduation shoot</a></p>
+      </div>
+    </section>
+
+    <!-- SHOWREEL: the player loads only when someone presses play. -->
+    <section class="section film-section" id="film" aria-labelledby="film-title">
+      <div class="wrap">
+        <div class="film-layout reveal">
+          <div><p class="eyebrow">A moving memory</p><h2 id="film-title">A little more life in <em>every frame.</em></h2></div>
+          <p>Sound, motion, and the in-between moments. Press play for a glimpse into the way we tell a story.</p>
+        </div>
+        <!-- FILMS: each video sits on its own with its message beside it. Files live in the "videos" folder. -->
+        <article class="film-feature reveal" aria-labelledby="film-studio-title">
+          <div class="video-frame vertical">
+            <video src="media/videos/business-ad.mp4#t=0.5" preload="metadata" playsinline aria-label="Mirrors Focus Studio film"></video>
+            <div class="video-placeholder">
+              <button class="play-button" type="button" aria-label="Play Mirrors Focus Studio film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+              <span class="video-caption">Mirrors Focus / The studio</span>
+            </div>
+          </div>
+          <div class="film-copy">
+            <p class="eyebrow">01 / The studio</p>
+            <h3 id="film-studio-title">Come and see <em>the studio.</em></h3>
+            <p>Sets, lighting and a team that makes you feel at ease. Here is where your photos and films are made.</p>
+            <!-- LOCATION: edit the studio address in the line below. -->
+            <p class="film-location"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Find us at <strong>Spring Plaza, Rooms 17 &amp; 18, Kimbo</strong></span></p>
+            <a class="button" href="#contact">Book a shoot</a>
+          </div>
+        </article>
+
+        <article class="film-feature flip reveal" aria-labelledby="film-birthday-title">
+          <div class="video-frame vertical">
+            <video src="media/videos/birthday-video.mp4#t=0.5" preload="metadata" playsinline aria-label="birthday shoot film"></video>
+            <div class="video-placeholder">
+              <button class="play-button" type="button" aria-label="Play birthday shoot film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+              <span class="video-caption">Birthday film</span>
+            </div>
+          </div>
+          <div class="film-copy">
+            <p class="eyebrow">02 / Birthdays</p>
+            <h3 id="film-birthday-title">Your birthday, <em>styled your way.</em></h3>
+            <p>Outfit changes, coloured sets and light picked to match the mood. Watch a birthday session come together.</p>
+            <div class="film-actions"><a class="button" href="#contact">Book a birthday shoot</a><a class="button secondary" href="#birthdays">See the photos</a></div>
+          </div>
+        </article>
+
+        <article class="film-feature reveal" aria-labelledby="film-graduation-title">
+          <div class="video-frame vertical">
+            <video src="media/videos/graduation-bts.mp4#t=0.5" preload="metadata" playsinline aria-label="graduation shoot, behind the scenes"></video>
+            <div class="video-placeholder">
+              <button class="play-button" type="button" aria-label="Play graduation shoot, behind the scenes"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+              <span class="video-caption">Graduation / Behind the scenes</span>
+            </div>
+          </div>
+          <div class="film-copy">
+            <p class="eyebrow">03 / Behind the scenes</p>
+            <h3 id="film-graduation-title">How a graduation shoot <em>comes together.</em></h3>
+            <p>Cap, gown and stole. Step behind the camera and see how we create graduation portraits you will be proud of.</p>
+            <div class="film-actions"><a class="button" href="#contact">Book a graduation shoot</a><a class="button secondary" href="#graduations">See the photos</a></div>
+          </div>
+        </article>
+
+        <article class="film-feature flip reveal" aria-labelledby="film-studio2-title">
+          <div class="video-frame vertical">
+            <video src="media/videos/business-ad-2.mp4#t=0.5" preload="metadata" playsinline aria-label="Mirrors Focus Studio film, part two"></video>
+            <div class="video-placeholder">
+              <button class="play-button" type="button" aria-label="Play Mirrors Focus Studio film, part two"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+              <span class="video-caption">Mirrors Focus / More from the studio</span>
+            </div>
+          </div>
+          <div class="film-copy">
+            <p class="eyebrow">04 / More from the studio</p>
+            <h3 id="film-studio2-title">A closer look at <em>what we do.</em></h3>
+            <p>More moments from the Mirrors Focus studio. Press play and see what a session with us looks like.</p>
+            <a class="button" href="#contact">Book a shoot</a>
+          </div>
+        </article>
+
+        <article class="film-feature reveal" aria-labelledby="film-business2-title">
+          <div class="video-frame vertical">
+            <video src="media/videos/business2.mp4#t=0.5" preload="metadata" playsinline aria-label="business content film"></video>
+            <div class="video-placeholder">
+              <button class="play-button" type="button" aria-label="Play business content film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+              <span class="video-caption">Business / Brand content</span>
+            </div>
+          </div>
+          <div class="film-copy">
+            <p class="eyebrow">05 / For your business</p>
+            <h3 id="film-business2-title">Content that works <em>for your brand.</em></h3>
+            <p>Photos and short videos for your business, ready for your website and social media.</p>
+            <a class="button" href="#contact">Book a business shoot</a>
+          </div>
+        </article>
+
+        <article class="film-feature flip reveal" aria-labelledby="film-business3-title">
+          <div class="video-frame vertical">
+            <video src="media/videos/business3.mp4#t=0.5" preload="metadata" playsinline aria-label="business film"></video>
+            <div class="video-placeholder">
+              <button class="play-button" type="button" aria-label="Play business film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+              <span class="video-caption">Business / Studio</span>
+            </div>
+          </div>
+          <div class="film-copy">
+            <p class="eyebrow">06 / Business</p>
+            <h3 id="film-business3-title">Show your business <em>at its best.</em></h3>
+            <p>From products to people, we capture the work you are proud of and help you share it.</p>
+            <a class="button" href="#contact">Book a business shoot</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Ways to work together</p><h2 id="services-title">Made around <em>your story.</em></h2></div>
+          <p>Every project starts with a conversation. Here are a few good places to begin.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01 / YOUR MILESTONE</span>
+            <h3>Birthdays &amp; graduations</h3>
+            <p>Styled studio sessions to celebrate a new year or everything it took to graduate.</p>
+            <ul><li>Birthday shoots</li><li>Graduation portraits</li><li>Short celebration films</li></ul>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">02 / YOUR PEOPLE</span>
+            <h3>Portraits &amp; families</h3>
+            <p>Easygoing sessions that leave space for real connection, at home or outdoors.</p>
+            <ul><li>Family &amp; couple sessions</li><li>Personal portraits</li><li>Milestones &amp; birthdays</li></ul>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">03 / YOUR WORK</span>
+            <h3>Brands &amp; events</h3>
+            <p>Considered imagery for independent businesses, gatherings, and good ideas.</p>
+            <ul><li>Product &amp; lifestyle</li><li>Corporate events</li><li>Social media content</li></ul>
+          </article>
+        </div>
+        <div class="hero-actions reveal" style="margin-top:2.5rem">
+          <a class="button" href="shop">Book online &amp; pay with M-Pesa</a>
+          <a class="button secondary" href="shop#prints">Prints, albums &amp; presets</a>
+          <a class="button secondary" href="shop#rentals">Hire the studio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process-section" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">How it works</p><h2 id="process-title">Simple, from <em>hello</em> to delivery.</h2></div>
+        </div>
+        <div class="process">
+          <div class="step reveal"><h3>Say hello</h3><p>Send a message with your date and ideas. We reply within two working days.</p></div>
+          <div class="step reveal"><h3>Plan together</h3><p>We talk through the story, the places and the people that matter most.</p></div>
+          <div class="step reveal"><h3>The shoot</h3><p>We stay present and unobtrusive, so the moments stay natural.</p></div>
+          <div class="step reveal"><h3>Your gallery</h3><p>Carefully edited photos and films, delivered in a private online gallery.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT: replace the image with a photo of yourself or your team, and edit the text. -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div class="about-visual reveal">
+          <img src="/logo.jpeg" alt="Mirrors Focus Productions logo" loading="lazy" width="320" height="320">
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">About the studio</p>
+          <h2 id="about-title">We photograph how it <em>felt.</em></h2>
+          <p class="lead">Anyone can record what a day looked like. We care about how it felt to be there.</p>
+          <p>Mirrors Focus is a photography and film studio for people who want honest, unforced pictures: the birthday you want to remember, the graduation you worked for, the quiet craft behind a product.</p>
+          <p>We work calmly and listen closely, so you can forget the camera and simply be in the moment. Then we turn it into images and films you will return to for years.</p>
+          <p class="signature">— Mirrors Focus Studio</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS: submissions stay private until approved; public display also requires client permission. -->
+    <section class="section testimonial" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Kind words</p><h2 id="reviews-title">Stories from <em>our clients.</em></h2></div>
+          <p>Reviews are checked by the studio before they appear here.</p>
+        </div>
+        <div class="review-list reveal" id="approved-reviews" aria-live="polite"><p class="small-muted">Loading reviews…</p></div>
+        <form class="inquiry-form review-form reveal" id="review-form" novalidate>
+          <div class="field"><label for="review-name">Your name (optional)</label><input id="review-name" name="name" maxlength="80" autocomplete="name" placeholder="How should we credit you?"></div>
+          <div class="field"><label for="review-service">What did we photograph?</label><input id="review-service" name="service" maxlength="80" placeholder="Birthday, graduation, brand…"></div>
+          <div class="field"><label for="review-rating">Your rating</label><select id="review-rating" name="rating" required><option value="" selected disabled>Choose a rating</option><option value="5">5 — Excellent</option><option value="4">4 — Great</option><option value="3">3 — Good</option><option value="2">2 — Fair</option><option value="1">1 — Poor</option></select></div>
+          <div class="field full"><label for="review-text">Your review</label><textarea id="review-text" name="review" minlength="10" maxlength="2000" required placeholder="Tell us about your experience…"></textarea></div>
+          <label class="checkbox field full"><input type="checkbox" name="publishConsent"> I agree that the studio may publish this review if it is approved.</label>
+          <p class="small-muted field full">Your review is stored privately and checked by the studio. It will only be published if you give permission and it is approved. Please do not include sensitive personal information.</p>
+          <div class="form-bottom">
+            <button class="button" type="submit">Submit review</button>
+            <p class="form-status" id="review-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Tell us what you’re dreaming up</p>
+          <h2 id="contact-title">Let’s make something <em>meaningful.</em></h2>
+          <p>Share a few details and we’ll take it from there. We usually reply within two working days.</p>
+          <div class="contact-links">
+            <a class="contact-link" href="https://wa.me/254757714989?text=Hello%20Mirrors%20Focus%20Studio%2C%20I%27d%20like%20to%20ask%20about%20booking%20a%20shoot." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+              <span><small>WhatsApp</small>Chat with us on WhatsApp</span>
+            </a>
+            <a class="contact-link" href="mailto:mirrorsfocusproductions@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span><small>Email</small>mirrorsfocusproductions@gmail.com</span>
+            </a>
+          </div>
+        </div>
+        <!-- Inquiries are saved to the studio database before a WhatsApp follow-up is offered. -->
+        <form class="inquiry-form reveal" id="inquiry-form" novalidate>
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Your full name"></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="service">What are you planning?</label><select id="service" name="service" required><option value="" selected disabled>Choose a service</option><option>Birthday</option><option>Graduation</option><option>Portraits &amp; families</option><option>Brand or event</option><option>Something else</option></select></div>
+          <div class="field"><label for="date">Date, if you know it</label><input id="date" name="date" type="date"></div>
+          <div class="field full"><label for="message">A little about your plans</label><textarea id="message" name="message" required placeholder="The place, the people, the feeling…"></textarea></div>
+          <label class="checkbox field full"><input type="checkbox" name="consent" required> I agree that the studio may store these details to respond to my inquiry.</label>
+          <div class="form-bottom">
+            <button class="button" type="submit">Save inquiry</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="photo-viewer" id="photo-viewer" aria-label="Photo viewer">
+    <div class="photo-viewer-toolbar">
+      <p class="photo-viewer-count" id="photo-viewer-count" aria-live="polite"></p>
+      <button class="photo-viewer-close" id="photo-viewer-close" type="button" aria-label="Close photo viewer">×</button>
+    </div>
+    <div class="photo-viewer-stage">
+      <button class="photo-viewer-nav" id="photo-viewer-previous" type="button" aria-label="Previous photo">‹</button>
+      <img id="photo-viewer-image" alt="">
+      <button class="photo-viewer-nav" id="photo-viewer-next" type="button" aria-label="Next photo">›</button>
+    </div>
+    <p class="photo-viewer-caption" id="photo-viewer-caption"></p>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="/logo.jpeg" alt="Mirrors Focus Studio" width="54" height="54">
+        <p><em>Beyond the image, we capture the feeling.</em>© <span id="year"></span> Mirrors Focus Studio</p>
+      </div>
+      <nav class="footer-links" aria-label="Social media and contact links">
+        <a href="https://www.instagram.com/MirrorsFocusProductiion/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@mirrors.focus.studio" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://wa.me/254757714989" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:mirrorsfocusproductions@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/254757714989?text=Hello%20Mirrors%20Focus%20Studio%2C%20I%27d%20like%20to%20ask%20about%20booking%20a%20shoot." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <!-- common.js: header, mobile menu and cart count (shared with the shop pages). -->
+  <script src="js/common.js"></script>
+  <script src="js/gallery.js"></script>
+  <script>
+    const WHATSAPP_NUMBER = "254757714989";
+
+    // SCROLL REVEAL
+    const revealItems = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+      revealItems.forEach((el) => observer.observe(el));
+    } else {
+      revealItems.forEach((el) => el.classList.add("is-visible"));
+    }
+
+    // PORTFOLIO FILTERS
+    const filterButtons = document.querySelectorAll(".filter");
+    const workCards = document.querySelectorAll(".work-card");
+    const filterStatus = document.getElementById("filter-status");
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const category = button.dataset.filter;
+        filterButtons.forEach((f) => f.setAttribute("aria-pressed", String(f === button)));
+        let shown = 0;
+        workCards.forEach((card) => {
+          const hide = category !== "all" && card.dataset.category !== category;
+          card.hidden = hide;
+          if (!hide) shown++;
+        });
+        filterStatus.textContent = `Showing ${shown} ${shown === 1 ? "project" : "projects"}`;
+      });
+    });
+
+    // INQUIRY FORM: store the request before offering a WhatsApp follow-up.
+    document.getElementById("inquiry-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const status = document.getElementById("form-status");
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        status.textContent = "Please fill in the highlighted fields.";
+        return;
+      }
+      const data = new FormData(form);
+      const get = (key) => (data.get(key) || "").toString().trim();
+      const button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
+      status.textContent = "Saving your inquiry…";
+      try {
+        await MF.api("/api/inquiries", {
+          method: "POST",
+          body: {
+            name: get("name"), email: get("email"), service: get("service"),
+            date: get("date"), message: get("message"), consent: data.get("consent") === "on",
+          },
+        });
+      } catch (error) {
+        status.textContent = error.message;
+        button.disabled = false;
+        return;
+      }
+      const lines = [
+        "Hello Mirrors Focus Studio,",
+        "",
+        `Name: ${get("name")}`,
+        `Email: ${get("email")}`,
+        `Service: ${get("service")}`,
+        get("date") ? `Date: ${get("date")}` : "",
+        "",
+        get("message"),
+      ].filter((line, i, arr) => !(line === "" && arr[i - 1] === ""));
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      status.replaceChildren(document.createTextNode(`Thanks, ${get("name")}! Your inquiry has been saved. `));
+      const whatsapp = document.createElement("a");
+      whatsapp.href = url;
+      whatsapp.target = "_blank";
+      whatsapp.rel = "noopener noreferrer";
+      whatsapp.textContent = "Continue on WhatsApp";
+      status.append(whatsapp);
+      form.reset();
+      button.disabled = false;
+    });
+
+    // REVIEWS: show only approved reviews with explicit publication permission.
+    const reviewList = document.getElementById("approved-reviews");
+    MF.api("/api/reviews").then(({ reviews }) => {
+      if (!reviews.length) {
+        reviewList.replaceChildren(document.createElement("p"));
+        reviewList.firstElementChild.className = "small-muted";
+        reviewList.firstElementChild.textContent = "No published reviews yet. Be the first to share your experience.";
+        return;
+      }
+      reviewList.replaceChildren(...reviews.map((review) => {
+        const card = document.createElement("article");
+        card.className = "review-card";
+        const stars = document.createElement("p");
+        stars.className = "review-rating";
+        stars.textContent = `${"★".repeat(review.rating)}${"☆".repeat(5 - review.rating)}`;
+        const quote = document.createElement("blockquote");
+        quote.textContent = review.review;
+        const credit = document.createElement("p");
+        credit.className = "review-credit";
+        credit.textContent = [review.name || "A client", review.service].filter(Boolean).join(" · ");
+        card.append(stars, quote, credit);
+        return card;
+      }));
+    }).catch((error) => {
+      reviewList.textContent = "Reviews could not be loaded right now.";
+      console.error("Could not load approved reviews:", error);
+    });
+
+    document.getElementById("review-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const status = document.getElementById("review-status");
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        status.textContent = "Please complete the required review fields.";
+        return;
+      }
+      const data = new FormData(form);
+      const button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
+      status.textContent = "Submitting your review…";
+      try {
+        await MF.api("/api/reviews", {
+          method: "POST",
+          body: {
+            name: data.get("name"), service: data.get("service"), rating: Number(data.get("rating")),
+            review: data.get("review"), publishConsent: data.get("publishConsent") === "on",
+          },
+        });
+        form.reset();
+        status.textContent = "Thank you. Your review has been saved for studio approval.";
+      } catch (error) {
+        status.textContent = error.message;
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

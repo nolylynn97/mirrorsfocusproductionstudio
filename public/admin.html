@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <title>Studio admin — Mirrors Focus Studio</title>
+</head>
+<body>
+  <header class="site-header scrolled solid" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Mirrors Focus Studio home">
+        <img class="brand-logo" src="logo.jpeg" alt="" width="46" height="46">
+        <span class="brand-name">STUDIO <b>ADMIN</b></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="/">Website</a>
+        <a href="/shop">Shop</a>
+        <a href="/account">Account</a>
+      </nav>
+      <div class="header-actions">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <div class="wrap" style="padding-top:3rem">
+      <div class="account-head">
+        <div><p class="eyebrow">Studio admin</p><h1 style="margin:0;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1">Orders, bookings <em>&amp; products</em></h1></div>
+      </div>
+      <div class="filters" role="tablist" aria-label="Admin sections">
+        <button class="filter" type="button" role="tab" data-tab="orders" aria-selected="true" aria-pressed="true">Orders</button>
+        <button class="filter" type="button" role="tab" data-tab="bookings" aria-selected="false" aria-pressed="false">Upcoming bookings</button>
+        <button class="filter" type="button" role="tab" data-tab="feedback" aria-selected="false" aria-pressed="false">Inquiries, reviews &amp; visits</button>
+        <button class="filter" type="button" role="tab" data-tab="products" aria-selected="false" aria-pressed="false">Products &amp; stock</button>
+      </div>
+      <div id="admin-root"><p class="small-muted">Loading…</p></div>
+    </div>
+  </main>
+
+  <dialog class="modal" id="product-dialog" aria-labelledby="product-title" style="width:min(640px,calc(100% - 2rem))">
+    <form method="dialog" class="modal-head">
+      <h2 id="product-title">Product</h2>
+      <button class="icon-button" value="cancel" aria-label="Close">✕</button>
+    </form>
+    <form class="modal-body" id="product-form" novalidate>
+      <div class="form-row">
+        <div class="field"><label for="pf-type">Type</label>
+          <select id="pf-type" name="type" required>
+            <option value="package">Shoot package (booked by date)</option>
+            <option value="rental">Studio hire (booked by the hour)</option>
+            <option value="print">Print / album (has stock)</option>
+            <option value="digital">Digital download</option>
+          </select>
+        </div>
+        <div class="field"><label for="pf-name">Name</label><input id="pf-name" name="name" required maxlength="120"></div>
+      </div>
+      <div class="field"><label for="pf-description">Description</label><textarea id="pf-description" name="description" maxlength="2000" style="min-height:90px"></textarea></div>
+      <div class="form-row">
+        <div class="field"><label for="pf-price" id="pf-price-label">Price (KES)</label><input id="pf-price" name="price" type="number" min="0" step="1" required></div>
+        <div class="field" data-for="package"><label for="pf-deposit">Deposit to book (KES)</label><input id="pf-deposit" name="deposit" type="number" min="0" step="1" placeholder="Blank = pay in full"></div>
+        <div class="field" data-for="print"><label for="pf-stock">Stock</label><input id="pf-stock" name="stock" type="number" min="0" step="1" placeholder="Blank = unlimited"></div>
+      </div>
+      <div class="form-row">
+        <div class="field" data-for="package"><label for="pf-capacity">Bookings per day</label><input id="pf-capacity" name="dailyCapacity" type="number" min="1" max="50" step="1" value="1"></div>
+        <div class="field" data-for="digital"><label for="pf-file">Download file name</label><input id="pf-file" name="fileName" placeholder="e.g. presets.zip"></div>
+        <div class="field"><label for="pf-sort">Display order</label><input id="pf-sort" name="sort" type="number" step="1" value="0"></div>
+      </div>
+      <div class="field"><label for="pf-image">Image</label><input id="pf-image" name="image" placeholder="images/wedding.jpg or https://…"></div>
+      <p class="small-muted" data-for="digital" style="margin:0">Put the download file in the <code>private/downloads</code> folder on the server. Only customers who paid can download it.</p>
+      <label class="checkbox"><input type="checkbox" id="pf-active" name="active" checked> Show in the shop</label>
+      <p class="notice error" id="pf-error" hidden role="alert"></p>
+      <button class="button" type="submit">Save product</button>
+    </form>
+  </dialog>
+
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

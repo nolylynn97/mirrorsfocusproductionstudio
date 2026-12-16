@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <meta name="description" content="Book a shoot, hire the studio, and order prints, albums and presets from Mirrors Focus Studio. Pay securely with M-Pesa.">
+  <link rel="icon" href="logo.jpeg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Shop &amp; Book — Mirrors Focus Studio</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header scrolled solid" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Mirrors Focus Studio home">
+        <img class="brand-logo" src="logo.jpeg" alt="" width="46" height="46">
+        <span class="brand-name">MIRRORS FOCUS <b>STUDIO</b></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/#work">Work</a>
+        <a href="/shop">Shop</a>
+        <a href="/account">Account</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-link" href="/cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 7h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <section class="page-hero wrap">
+      <p class="eyebrow">Shop &amp; book</p>
+      <h1>Book your day, <em>keep the feeling.</em></h1>
+      <p class="lead">Reserve a shoot with a deposit, hire the studio by the hour, or order prints, albums and presets. Pay securely with M-Pesa.</p>
+      <div class="filters" role="navigation" aria-label="Shop sections" style="margin-top:2rem">
+        <a class="filter" href="#packages">Shoot packages</a>
+        <a class="filter" href="#rentals">Studio hire</a>
+        <a class="filter" href="#prints">Prints &amp; albums</a>
+        <a class="filter" href="#digital">Digital</a>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <p class="notice error" id="shop-error" hidden></p>
+      <div id="shop-sections"><p class="small-muted">Loading the shop…</p></div>
+    </div>
+  </main>
+
+  <dialog class="modal" id="booking-dialog" aria-labelledby="booking-title">
+    <form method="dialog" class="modal-head">
+      <div>
+        <h2 id="booking-title">Choose a date</h2>
+        <p id="booking-sub"></p>
+      </div>
+      <button class="icon-button" value="cancel" aria-label="Close">✕</button>
+    </form>
+    <div class="modal-body">
+      <div>
+        <div class="cal-head">
+          <button class="icon-button" type="button" id="cal-prev" aria-label="Previous month">‹</button>
+          <strong id="cal-title" aria-live="polite"></strong>
+          <button class="icon-button" type="button" id="cal-next" aria-label="Next month">›</button>
+        </div>
+        <div class="cal-grid" id="cal-grid" role="grid"></div>
+        <div class="cal-legend"><span>Crossed out = fully booked</span><span>Greyed = not bookable</span></div>
+      </div>
+      <div class="form-row" id="time-row" hidden>
+        <div class="field"><label for="start-hour">Start time</label><select id="start-hour"></select></div>
+        <div class="field"><label for="hours">How long</label><select id="hours"></select></div>
+      </div>
+      <p class="notice" id="booking-summary" hidden></p>
+      <button class="button" type="button" id="booking-add" disabled>Add to cart</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="logo.jpeg" alt="" width="54" height="54">
+        <p><em>Beyond the image, we capture the feeling.</em>© <span id="year"></span> Mirrors Focus Studio</p>
+      </div>
+      <nav class="footer-links" aria-label="Contact links">
+        <a href="https://wa.me/254757714989" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:mirrorsfocusproductions@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

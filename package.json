@@ -1,0 +1,15 @@
+{
+  "name": "mirrors-focus-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mirrors Focus Studio website and shop: bookings, prints, digital products and studio hire with M-Pesa payments.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

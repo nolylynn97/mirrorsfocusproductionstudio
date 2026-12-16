@@ -1,0 +1,21 @@
+.video-page { min-height: 100vh; background: radial-gradient(50rem 35rem at 50% 0%, rgb(201 162 74 / .12), transparent 70%), var(--page); }
+.video-page-header { position: static; border-bottom: 1px solid var(--line); background: transparent; }
+.video-page-header .header-inner { width: min(1180px, calc(100% - 3rem)); }
+.video-page-main { width: min(960px, calc(100% - 3rem)); margin: clamp(3rem, 9vh, 6rem) auto; text-align: center; }
+.video-page-main h1 { font-size: clamp(2.6rem, 7vw, 5rem); }
+.video-page-intro { max-width: 38rem; margin: 1rem auto 0; color: var(--muted); }
+.video-page-player { margin-top: 2rem; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: #050505; box-shadow: 0 35px 75px rgb(0 0 0 / .55); }
+.video-page-player video { display: block; width: 100%; max-height: 72vh; aspect-ratio: 16 / 9; background: #050505; object-fit: contain; }
+.video-page-note { margin: .85rem 0 0; color: var(--muted); font-size: .8rem; }
+.video-page-back { padding: .55rem 1rem; border: 1px solid var(--line); border-radius: 100px; color: var(--gold-light); font-size: .82rem; text-decoration: none; }
+.video-page-back:hover { border-color: var(--gold); background: rgb(201 162 74 / .08); }
+
+@media (max-width: 540px) {
+  .video-page-header .header-inner, .video-page-main { width: calc(100% - 2rem); }
+  .video-page-header .brand { gap: .5rem; }
+  .video-page-header .brand-logo { width: 38px; height: 38px; }
+  .video-page-header .brand-name { font-size: .62rem; letter-spacing: .1em; }
+  .video-page-back { padding: .5rem .75rem; font-size: .72rem; }
+  .video-page-main { margin-block: 3rem; }
+  .video-page-player video { aspect-ratio: 9 / 16; max-height: 68vh; }
+}
