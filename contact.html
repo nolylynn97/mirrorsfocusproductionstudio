@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#141414" name="theme-color"/>
+<meta content="Photography and films that hold on to how the day felt. Mirrors Focus Studio — portraits, birthdays, graduations, brands and events. Beyond the image, we capture the feeling." name="description"/>
+<meta content="Mirrors Focus Studio — Photography &amp; Film" property="og:title"/>
+<meta content="Beyond the image, we capture the feeling. Portraits, birthdays, graduations, brands and events." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="public/logo.jpeg" property="og:image"/>
+<link href="public/logo.jpeg" rel="icon" type="image/jpeg"/>
+<link href="public/logo.jpeg" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<title>Mirrors Focus Studio — Photography &amp; Film</title>
+
+<link rel="stylesheet" href="site.css"></head><body><header class="site-header" id="site-header">
+<div class="wrap header-inner">
+<a aria-label="Mirrors Focus Studio, back to top" class="brand" href="index.html">
+<img alt="Mirrors Focus Studio" class="brand-logo" height="46" src="public/logo.jpeg" width="46"/>
+<span class="brand-name">MIRRORS FOCUS <b>STUDIO</b></span>
+</a>
+<nav aria-label="Main navigation" class="main-nav" id="main-nav"><a href="index.html">Home</a><a href="work.html">Work</a><a href="social-media.html">Social Media</a><a href="about.html">About</a><a href="testimonials.html">Testimonials</a><a href="contact.html">Contact</a></nav>
+<a class="button small header-cta" href="contact.html">Book a shoot</a>
+<button aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" class="nav-toggle" id="nav-toggle" type="button">
+<span></span><span></span><span></span>
+</button>
+</div>
+</header><main id="main" class="page"><section aria-labelledby="contact-title" class="section" id="contact">
+<div class="wrap contact-layout">
+<div class="contact-copy reveal">
+<p class="eyebrow">Tell us what you’re dreaming up</p>
+<h2 id="contact-title">Let’s make something <em>meaningful.</em></h2>
+<p>Share a few details and we’ll take it from there. We usually reply within two working days.</p>
+<div class="contact-links">
+<a class="contact-link" href="https://wa.me/254757714989?text=Hello%20Mirrors%20Focus%20Studio%2C%20I%27d%20like%20to%20ask%20about%20booking%20a%20shoot." rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"></path></svg>
+<span><small>WhatsApp</small>+254 757 714 989</span>
+</a>
+<a class="contact-link" href="mailto:mirrorsfocusproductions@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3 7 9 6 9-6"></path></svg>
+<span><small>Email</small>mirrorsfocusproductions@gmail.com</span>
+</a>
+</div>
+</div>
+<!-- FORM: submitting opens WhatsApp with the details filled in, so inquiries reach the studio
+             without a backend. To use a form service (e.g. Formspree) instead, add action/method here. -->
+<form class="inquiry-form reveal" id="inquiry-form" novalidate="">
+<div class="field"><label for="name">Your name</label><input autocomplete="name" id="name" name="name" placeholder="Your full name" required=""/></div>
+<div class="field"><label for="email">Email address</label><input autocomplete="email" id="email" name="email" placeholder="you@example.com" required="" type="email"/></div>
+<div class="field"><label for="service">What are you planning?</label><select id="service" name="service" required=""><option disabled="" selected="" value="">Choose a service</option><option>Birthday</option><option>Graduation</option><option>Portraits &amp; families</option><option>Brand or event</option><option>Something else</option></select></div>
+<div class="field"><label for="date">Date, if you know it</label><input id="date" name="date" type="date"/></div>
+<div class="field full"><label for="message">A little about your plans</label><textarea id="message" name="message" placeholder="The place, the people, the feeling…" required=""></textarea></div>
+<div class="form-bottom">
+<button class="button" type="submit">Send via WhatsApp</button>
+<p aria-live="polite" class="form-status" id="form-status" role="status"></p>
+</div>
+</form>
+</div>
+</section></main><dialog aria-label="Photo viewer" class="photo-viewer" id="photo-viewer">
+<div class="photo-viewer-toolbar">
+<p aria-live="polite" class="photo-viewer-count" id="photo-viewer-count"></p>
+<button aria-label="Close photo viewer" class="photo-viewer-close" id="photo-viewer-close" type="button">×</button>
+</div>
+<div class="photo-viewer-stage">
+<button aria-label="Previous photo" class="photo-viewer-nav" id="photo-viewer-previous" type="button">‹</button>
+<img alt="" id="photo-viewer-image"/>
+<button aria-label="Next photo" class="photo-viewer-nav" id="photo-viewer-next" type="button">›</button>
+</div>
+<p class="photo-viewer-caption" id="photo-viewer-caption"></p>
+</dialog><footer class="site-footer">
+<div class="wrap footer-inner">
+<div class="footer-brand">
+<img alt="Mirrors Focus Studio" class="footer-logo" height="54" src="public/logo.jpeg" width="54"/>
+<p><em>Beyond the image, we capture the feeling.</em>© <span id="year"></span> Mirrors Focus Studio</p>
+</div>
+<nav aria-label="Social media and contact links" class="footer-links">
+<a href="https://www.instagram.com/mirrorsfocusstudio?knvt=a2tncnp0ajh2Z204" rel="noopener noreferrer" target="_blank">Instagram</a>
+<a href="https://www.tiktok.com/@mirrors.focus.studio" rel="noopener noreferrer" target="_blank">TikTok</a>
+<a href="https://wa.me/254757714989" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+<a href="mailto:mirrorsfocusproductions@gmail.com">Email</a>
+</nav>
+</div>
+</footer><script src="public/js/gallery.js"></script><script src="site.js"></script></body></html>
