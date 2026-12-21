@@ -35,7 +35,7 @@
 <label>Your review<br><textarea name="t" rows="5" required style="width:100%;padding:.7rem;font:inherit"></textarea></label>
 <label><input type="checkbox" name="ok"> You may show my review and name on your website</label>
 <button class="button" type="submit">Send on WhatsApp</button></form></section>
-<script>document.getElementById("rv").addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;location.href="https://wa.me/254757714989?text="+encodeURIComponent(`Review from ${f.n.value}\nShoot: ${f.e.value}\nRating: ${f.r.value}/5\n${f.t.value}\nMay show on website: ${f.ok.checked?"Yes":"No"}`)})</script></main><dialog aria-label="Photo viewer" class="photo-viewer" id="photo-viewer">
+<script>document.getElementById("rv").addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;location.href="https://wa.me/254757714989?text="+encodeURIComponent((c=>f.ok.checked?`${c(f.n.value)} | ${f.r.value} | ${c(f.t.value)}`:c(`PRIVATE, do not publish. ${f.n.value}, ${f.r.value}/5: ${f.t.value}`))(s=>s.replace(/[|\s]+/g," ").trim()))})</script></main><dialog aria-label="Photo viewer" class="photo-viewer" id="photo-viewer">
 <div class="photo-viewer-toolbar">
 <p aria-live="polite" class="photo-viewer-count" id="photo-viewer-count"></p>
 <button aria-label="Close photo viewer" class="photo-viewer-close" id="photo-viewer-close" type="button">×</button>

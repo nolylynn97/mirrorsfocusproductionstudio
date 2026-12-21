@@ -33,7 +33,7 @@
 <blockquote>They didn’t just capture how everything looked. They caught exactly how it felt to be there.</blockquote>
 <cite>Mirrors Focus client</cite>
 </div>
-</section><p class="info"><a class="button" href="review.html">Leave a review</a></p></main><dialog aria-label="Photo viewer" class="photo-viewer" id="photo-viewer">
+</section><p class="info"><a class="button" href="review.html">Leave a review</a></p><section class="info" id="reviews"></section><script>fetch("reviews.txt",{cache:"no-store"}).then(r=>r.ok?r.text():"").then(x=>x.split("\n").forEach(l=>{const p=l.split("|");if(l.startsWith("Write one review"))return;if(p.length<3)return;const [n,r,...m]=p,q=document.createElement("blockquote"),a=document.createElement("p"),b=document.createElement("p");const s=Math.min(5,Math.max(0,parseInt(r)||0));a.textContent="★".repeat(s)+"☆".repeat(5-s);b.textContent=m.join("|").trim();const c=document.createElement("cite");c.textContent=n.trim();q.append(a,b,c);document.getElementById("reviews").prepend(q)}))</script></main><dialog aria-label="Photo viewer" class="photo-viewer" id="photo-viewer">
 <div class="photo-viewer-toolbar">
 <p aria-live="polite" class="photo-viewer-count" id="photo-viewer-count"></p>
 <button aria-label="Close photo viewer" class="photo-viewer-close" id="photo-viewer-close" type="button">×</button>
