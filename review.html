@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#141414" name="theme-color"/>
+<meta content="Photography and films that hold on to how the day felt. Mirrors Focus Studio — portraits, birthdays, graduations, brands and events. Beyond the image, we capture the feeling." name="description"/>
+<meta content="Mirrors Focus Studio — Photography &amp; Film" property="og:title"/>
+<meta content="Beyond the image, we capture the feeling. Portraits, birthdays, graduations, brands and events." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="public/logo.jpeg" property="og:image"/>
+<link href="public/logo.jpeg" rel="icon" type="image/jpeg"/>
+<link href="public/logo.jpeg" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<title>Leave a review — Mirrors Focus Studio</title>
+
+<link rel="stylesheet" href="site.css?v=2"></head><body><header class="site-header" id="site-header">
+<div class="wrap header-inner">
+<a aria-label="Mirrors Focus Studio, back to top" class="brand" href="index.html">
+<img alt="Mirrors Focus Studio" class="brand-logo" height="46" src="public/logo.jpeg" width="46"/>
+<span class="brand-name">MIRRORS FOCUS <b>STUDIO</b></span>
+</a>
+<nav aria-label="Main navigation" class="main-nav" id="main-nav"><a href="index.html">Home</a><a href="work.html">Work</a><a href="social-media.html">Social Media</a><a href="about.html">About</a><a href="testimonials.html">Testimonials</a><a href="contact.html">Contact</a></nav>
+<a class="button small header-cta" href="contact.html">Book a shoot</a>
+<button aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" class="nav-toggle" id="nav-toggle" type="button">
+<span></span><span></span><span></span>
+</button>
+</div>
+</header><main id="main" class="page"><section class="info"><h1>How was your shoot?</h1>
+<p>Thank you for choosing Mirrors Focus Studio. Tell us about your experience.</p>
+<form id="rv" style="display:grid;gap:1rem">
+<label>Your name<br><input name="n" required style="width:100%;padding:.7rem;font:inherit"></label>
+<label>Type of shoot or event<br><input name="e" required style="width:100%;padding:.7rem;font:inherit"></label>
+<label>Rating<br><select name="r" required style="width:100%;padding:.7rem;font:inherit"><option value="">Choose</option><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label>
+<label>Your review<br><textarea name="t" rows="5" required style="width:100%;padding:.7rem;font:inherit"></textarea></label>
+<label><input type="checkbox" name="ok"> You may show my review and name on your website</label>
+<button class="button" type="submit">Send on WhatsApp</button></form></section>
+<script>document.getElementById("rv").addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;location.href="https://wa.me/254757714989?text="+encodeURIComponent(`Review from ${f.n.value}\nShoot: ${f.e.value}\nRating: ${f.r.value}/5\n${f.t.value}\nMay show on website: ${f.ok.checked?"Yes":"No"}`)})</script></main><dialog aria-label="Photo viewer" class="photo-viewer" id="photo-viewer">
+<div class="photo-viewer-toolbar">
+<p aria-live="polite" class="photo-viewer-count" id="photo-viewer-count"></p>
+<button aria-label="Close photo viewer" class="photo-viewer-close" id="photo-viewer-close" type="button">×</button>
+</div>
+<div class="photo-viewer-stage">
+<button aria-label="Previous photo" class="photo-viewer-nav" id="photo-viewer-previous" type="button">‹</button>
+<img alt="" id="photo-viewer-image"/>
+<button aria-label="Next photo" class="photo-viewer-nav" id="photo-viewer-next" type="button">›</button>
+</div>
+<p class="photo-viewer-caption" id="photo-viewer-caption"></p>
+</dialog><footer class="site-footer">
+<div class="wrap footer-inner">
+<div class="footer-brand">
+<img alt="Mirrors Focus Studio" class="footer-logo" height="54" src="public/logo.jpeg" width="54"/>
+<p><em>Beyond the image, we capture the feeling.</em>© <span id="year"></span> Mirrors Focus Studio</p>
+</div>
+<nav aria-label="Social media and contact links" class="footer-links">
+<a href="https://www.instagram.com/mirrorsfocusstudio?knvt=a2tncnp0ajh2Z204" rel="noopener noreferrer" target="_blank">Instagram</a>
+<a href="https://www.tiktok.com/@mirrors.focus.studio" rel="noopener noreferrer" target="_blank">TikTok</a>
+<a href="https://wa.me/254757714989" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+<a href="mailto:mirrorsfocusproductions@gmail.com">Email</a>
+</nav>
+</div>
+</footer><script src="public/js/gallery.js"></script><script src="site.js?v=2"></script></body></html>
